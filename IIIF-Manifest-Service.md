@@ -15,7 +15,7 @@ Specification Draft:
 
 The de-normalization transformation involves removing all blank node references, replacing prefixed elements with aliases, removing rdf:first and rdf:rest elements, and validating the output as JSON.
 
-* The output should conform exactly to the IIIF standard that dictates the expectations of the client viewer.
+* The output response should conform exactly to the IIIF standard that dictates the expectations of the client viewer.
 
 ### Problem
 * The complexity of the "de-normalization" of JSON-LD lists.
