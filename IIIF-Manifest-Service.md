@@ -1,7 +1,7 @@
 ## IIIF Manifest Service
 
 Specification Draft:
-* This service returns a standard JSON IIIF Manifest from a web application query request.   
+* This service returns a specification conformant JSON IIIF Manifest from a web application query request.   
 * The query request is a parameterized API call 
  * (e.g. `http://blumenbach.org/<datasource>?subject=<subject>&template=manifest `)
 * The service routes the template parameter to a datasource with a matching [query template](https://github.com/blumenbach/iiif-builder/blob/master/iiif/templates/sparqlconstructtemplate_multi.sparql).
